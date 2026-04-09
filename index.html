@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AirWave – Wireless Freedom</title>
+  <meta name="description" content="AirWave wireless earphone – suara jernih, koneksi stabil, dan baterai tahan lama untuk kebebasan mendengarkan musik kapan saja." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======= NAVBAR ======= -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="nav-logo">
+        <span class="logo-icon">◈</span>
+        AirWave
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#features" id="nav-features">Features</a></li>
+        <li><a href="#specs" id="nav-specs">Specs</a></li>
+        <li><a href="#why" id="nav-why">Why AirWave</a></li>
+      </ul>
+      <a href="#buy" class="nav-cta" id="nav-cta">Buy Now</a>
+    </div>
+  </nav>
+
+  <!-- ======= HERO SECTION ======= -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-circles">
+      <div class="circle circle-1"></div>
+      <div class="circle circle-2"></div>
+      <div class="circle circle-3"></div>
+    </div>
+
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge" id="hero-badge">✦ New Generation</div>
+        <h1 class="hero-title" id="hero-title">
+          Wireless<br /><span class="gradient-text">Freedom.</span>
+        </h1>
+        <p class="hero-desc" id="hero-desc">
+          Suara kristal jernih. Baterai 36 jam. Koneksi Bluetooth 5.3 yang tak terputus.
+          Rasakan kebebasan mendengarkan musik tanpa batas.
+        </p>
+        <div class="hero-actions" id="hero-actions">
+          <a href="#buy" class="btn-primary" id="btn-buy-hero">Buy Now — Rp 899k</a>
+          <a href="#features" class="btn-ghost" id="btn-learn-more">Explore Features ↓</a>
+        </div>
+        <div class="hero-stats" id="hero-stats">
+          <div class="stat">
+            <span class="stat-value">36H</span>
+            <span class="stat-label">Battery Life</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value">ANC</span>
+            <span class="stat-label">Noise Cancel</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value">IPX4</span>
+            <span class="stat-label">Water Resist</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" id="hero-visual">
+        <div class="product-showcase">
+          <div class="product-glow"></div>
+          <!-- SVG Earphone Illustration -->
+          <svg class="earphone-svg" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" id="earphone-illustration">
+            <!-- Case -->
+            <rect x="80" y="250" width="240" height="190" rx="40" ry="40" fill="#f5f5f7" stroke="#e0e0e0" stroke-width="1.5"/>
+            <rect x="88" y="258" width="224" height="182" rx="35" ry="35" fill="#fafafa" stroke="#ebebeb" stroke-width="0.8"/>
+            <!-- Case hinge line -->
+            <line x1="80" y1="340" x2="320" y2="340" stroke="#d5d5d5" stroke-width="1"/>
+            <!-- Case LED dot -->
+            <circle cx="200" cy="422" r="5" fill="#a0a0a0"/>
+            <circle cx="200" cy="422" r="3" fill="#c8c8c8"/>
+            <!-- Left earbud slot -->
+            <ellipse cx="148" cy="299" rx="38" ry="28" fill="#ececec" stroke="#d8d8d8" stroke-width="1"/>
+            <!-- Right earbud slot -->
+            <ellipse cx="252" cy="299" rx="38" ry="28" fill="#ececec" stroke="#d8d8d8" stroke-width="1"/>
+
+            <!-- Left Earbud (floating) -->
+            <g class="earbud-left" transform="translate(148, 100)">
+              <!-- earbud body -->
+              <ellipse cx="0" cy="0" rx="32" ry="38" fill="url(#budGrad)" stroke="#d0d0d0" stroke-width="1.2"/>
+              <!-- stem -->
+              <rect x="-8" y="30" width="16" height="55" rx="8" fill="url(#stemGrad)" stroke="#d0d0d0" stroke-width="1"/>
+              <rect x="-5" y="32" width="10" height="50" rx="5" fill="url(#stemHighlight)"/>
+              <!-- speaker mesh -->
+              <ellipse cx="0" cy="-5" rx="18" ry="20" fill="#e8e8e8" stroke="#d0d0d0" stroke-width="0.8"/>
+              <circle cx="0" cy="-5" r="6" fill="#d5d5d5"/>
+              <!-- tip -->
+              <ellipse cx="0" cy="-32" rx="10" ry="8" fill="#e0e0e0" stroke="#ccc" stroke-width="0.8"/>
+              <!-- shine -->
+              <ellipse cx="-12" cy="-14" rx="6" ry="10" fill="rgba(255,255,255,0.6)" transform="rotate(-20,-12,-14)"/>
+            </g>
+
+            <!-- Right Earbud (floating) -->
+            <g class="earbud-right" transform="translate(252, 90)">
+              <ellipse cx="0" cy="0" rx="32" ry="38" fill="url(#budGrad)" stroke="#d0d0d0" stroke-width="1.2"/>
+              <rect x="-8" y="30" width="16" height="55" rx="8" fill="url(#stemGrad)" stroke="#d0d0d0" stroke-width="1"/>
+              <rect x="-5" y="32" width="10" height="50" rx="5" fill="url(#stemHighlight)"/>
+              <ellipse cx="0" cy="-5" rx="18" ry="20" fill="#e8e8e8" stroke="#d0d0d0" stroke-width="0.8"/>
+              <circle cx="0" cy="-5" r="6" fill="#d5d5d5"/>
+              <ellipse cx="0" cy="-32" rx="10" ry="8" fill="#e0e0e0" stroke="#ccc" stroke-width="0.8"/>
+              <ellipse cx="-12" cy="-14" rx="6" ry="10" fill="rgba(255,255,255,0.6)" transform="rotate(-20,-12,-14)"/>
+            </g>
+
+            <defs>
+              <linearGradient id="budGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ffffff"/>
+                <stop offset="100%" stop-color="#e8e8e8"/>
+              </linearGradient>
+              <linearGradient id="stemGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#e5e5e5"/>
+                <stop offset="50%" stop-color="#f8f8f8"/>
+                <stop offset="100%" stop-color="#dedede"/>
+              </linearGradient>
+              <linearGradient id="stemHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="rgba(255,255,255,0.0)"/>
+                <stop offset="50%" stop-color="rgba(255,255,255,0.7)"/>
+                <stop offset="100%" stop-color="rgba(255,255,255,0.0)"/>
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <!-- Floating badges -->
+          <div class="float-badge badge-1" id="badge-sound">
+            <span class="badge-icon">🎵</span>
+            <div>
+              <div class="badge-title">Hi-Fi Sound</div>
+              <div class="badge-sub">24-bit Audio</div>
+            </div>
+          </div>
+          <div class="float-badge badge-2" id="badge-battery">
+            <span class="badge-icon">⚡</span>
+            <div>
+              <div class="badge-title">36H Battery</div>
+              <div class="badge-sub">Fast Charge</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FEATURES SECTION ======= -->
+  <section class="features" id="features">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Core Features</span>
+        <h2 class="section-title">Dibuat untuk Pengalaman<br />Terbaik</h2>
+      </div>
+
+      <div class="features-grid" id="features-grid">
+
+        <div class="feature-card feature-large" id="feat-sound">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <circle cx="18" cy="18" r="17" stroke="#1a1a1a" stroke-width="1.5"/>
+                <path d="M12 22 Q18 10 24 22" stroke="#1a1a1a" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <path d="M9 25 Q18 5 27 25" stroke="#888" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.5"/>
+                <circle cx="18" cy="22" r="2.5" fill="#1a1a1a"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="feature-title">Suara Kristal Jernih</h3>
+          <p class="feature-desc">Driver 12mm dengan teknologi custom-tuned menghadirkan bass yang dalam, midrange hangat, dan treble yang crisp. Seperti live concert di telingamu.</p>
+          <div class="feature-tag-list">
+            <span class="ftag">24-bit HD</span>
+            <span class="ftag">Spatial Audio</span>
+            <span class="ftag">Dolby Atmos</span>
+          </div>
+        </div>
+
+        <div class="feature-card" id="feat-connection">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M6 18 Q18 4 30 18" stroke="#1a1a1a" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <path d="M10 22 Q18 12 26 22" stroke="#1a1a1a" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <path d="M14 26 Q18 20 22 26" stroke="#1a1a1a" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <circle cx="18" cy="29" r="2.5" fill="#1a1a1a"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="feature-title">Koneksi Super Stabil</h3>
+          <p class="feature-desc">Bluetooth 5.3 dengan latency hanya 35ms. Tidak ada lag, tidak ada putus-putus — bahkan di keramaian.</p>
+          <div class="feature-tag-list">
+            <span class="ftag">BT 5.3</span>
+            <span class="ftag">35ms Latency</span>
+          </div>
+        </div>
+
+        <div class="feature-card" id="feat-battery">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <rect x="5" y="11" width="24" height="14" rx="3" stroke="#1a1a1a" stroke-width="1.8"/>
+                <rect x="29" y="15" width="3" height="6" rx="1.5" fill="#1a1a1a"/>
+                <rect x="8" y="14" width="15" height="8" rx="2" fill="#1a1a1a" opacity="0.7"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="feature-title">Baterai Tahan Lama</h3>
+          <p class="feature-desc">9 jam playback di earphone + 27 jam ekstra dari case. Total 36 jam musik tanpa henti. Charge 10 menit = 2 jam playback.</p>
+          <div class="feature-tag-list">
+            <span class="ftag">36H Total</span>
+            <span class="ftag">Fast Charge</span>
+          </div>
+        </div>
+
+        <div class="feature-card" id="feat-anc">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M8 28 L18 18 L28 28" stroke="#1a1a1a" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <path d="M5 22 Q18 8 31 22" stroke="#888" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.4"/>
+                <circle cx="18" cy="18" r="3" fill="#1a1a1a"/>
+                <line x1="8" y1="8" x2="28" y2="28" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="feature-title">Active Noise Cancelling</h3>
+          <p class="feature-desc">Teknologi ANC generasi ke-3 memblokir hingga 35dB kebisingan sekitar. Fokus tanpa gangguan di manapun kamu berada.</p>
+          <div class="feature-tag-list">
+            <span class="ftag">–35dB ANC</span>
+            <span class="ftag">Transparency Mode</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= WHY SECTION ======= -->
+  <section class="why-section" id="why">
+    <div class="section-container">
+      <div class="why-inner">
+        <div class="why-text">
+          <span class="section-tag">Why AirWave</span>
+          <h2 class="section-title">Lebih dari Sekadar<br />Earphone</h2>
+          <p class="why-desc">AirWave dirancang dengan detail sempurna — dari material premium hingga algoritma audio yang dioptimalkan secara cermat. Setiap detail penting.</p>
+          <ul class="why-list" id="why-list">
+            <li id="why-1"><span class="check">✓</span> Ergonomic fit — nyaman dipakai seharian</li>
+            <li id="why-2"><span class="check">✓</span> IPX4 water resistant — aman untuk olahraga</li>
+            <li id="why-3"><span class="check">✓</span> Kontrol sentuh — tap & swipe intuitif</li>
+            <li id="why-4"><span class="check">✓</span> Mikrofon 6-array — jernih untuk telepon</li>
+            <li id="why-5"><span class="check">✓</span> Kompatibel iOS & Android</li>
+          </ul>
+        </div>
+        <div class="why-visual" id="why-visual">
+          <div class="specs-card">
+            <div class="specs-title">Technical Specs</div>
+            <div class="specs-list">
+              <div class="spec-row">
+                <span class="spec-key">Driver</span>
+                <span class="spec-val">12mm Dynamic</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Frequency</span>
+                <span class="spec-val">20Hz – 20kHz</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Bluetooth</span>
+                <span class="spec-val">5.3 (A2DP, AVRCP)</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Codec</span>
+                <span class="spec-val">SBC, AAC, LDAC</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Latency</span>
+                <span class="spec-val">35ms (Gaming Mode)</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Battery (Bud)</span>
+                <span class="spec-val">9 hours</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Battery (Case)</span>
+                <span class="spec-val">27 hours</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Charge Time</span>
+                <span class="spec-val">60 min (full)</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Water Resistance</span>
+                <span class="spec-val">IPX4</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key">Weight</span>
+                <span class="spec-val">5.6g per bud</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= BUY / CTA SECTION ======= -->
+  <section class="cta-section" id="buy">
+    <div class="section-container">
+      <div class="cta-inner">
+        <div class="cta-badge">Limited Time Offer</div>
+        <h2 class="cta-title">Siap Merasakan<br />Perbedaannya?</h2>
+        <p class="cta-desc">Tersedia dalam warna White, Space Gray, dan Midnight Black.<br />Garansi resmi 1 tahun + free ongkir seluruh Indonesia.</p>
+        <div class="price-display">
+          <span class="price-old">Rp 1.299.000</span>
+          <span class="price-new">Rp 899.000</span>
+          <span class="price-save">Hemat 31%</span>
+        </div>
+        <div class="cta-actions">
+          <a href="#" class="btn-primary btn-large" id="btn-buy-main">🛒 Buy Now</a>
+          <a href="#" class="btn-outline" id="btn-compare">Bandingkan Produk</a>
+        </div>
+        <p class="cta-note">⚡ Tersedia di Tokopedia, Shopee, dan toko resmi</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-icon">◈</span> AirWave
+          </div>
+          <p class="footer-tagline">Sound that sets you free.</p>
+        </div>
+        <div class="footer-links-group">
+          <div class="footer-col">
+            <h4>Produk</h4>
+            <ul>
+              <li><a href="#">AirWave Pro</a></li>
+              <li><a href="#">AirWave Lite</a></li>
+              <li><a href="#">Accessories</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Garansi</a></li>
+              <li><a href="#">Kontak</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Ikuti Kami</h4>
+            <ul>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">TikTok</a></li>
+              <li><a href="#">YouTube</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AirWave Audio. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
